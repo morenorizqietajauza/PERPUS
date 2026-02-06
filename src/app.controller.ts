@@ -6,12 +6,7 @@ export class AppController {
   constructor(private readonly appService: AppService) {}
 
   @Get('welcome')
-  getHello(): string {
-    return this.appService.getHello();
-  }
-
-  @Get('tambah')
-  getSum(): number {
-    return this.appService.tambah(10, 5);
+  getWelcome(): string {
+    return this.appService.getWelcome();
   }
 }
